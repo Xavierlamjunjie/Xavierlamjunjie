@@ -1,6 +1,5 @@
 <img src="./assets/banner.svg" width="100%" alt="Xavier Lam, Information Security undergraduate at the Singapore Institute of Technology" />
 
-I'm looking for a cybersecurity internship in security operations or threat detection.
 
 [LinkedIn](https://linkedin.com/in/xavier-lam-jun-jie)
 
