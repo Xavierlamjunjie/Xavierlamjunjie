@@ -35,8 +35,12 @@ UOB's operations team plans cash refills for about 350 ATMs across Singapore lar
 A Medium-Hard JWT web exploitation challenge, shipped with tiered hints and negative test cases.
 <!-- Link the repo here once it is public. -->
 
-**[XSScan](https://github.com/FYP-SP/XSScan-Windows)** &nbsp;<sub>Team lead, Singapore Polytechnic</sub><br />
-Led a team of five building a cross-site scripting scanner for web applications.
+**[XSScan](https://github.com/FYP-SP/XSScan-Windows)** &nbsp;<sub>Team lead, Singapore Polytechnic final-year project, 2022 to 2023</sub><br />
+A static analysis tool that finds cross-site scripting bugs in JavaScript source code before it ships. I led a team of five to build it, with Windows and Linux versions.
+
+- Upload a zipped project and XSScan builds a CodeQL database from it, then runs 10 custom queries covering reflected, stored, DOM and client-side XSS, unsafe HTML construction, unsafe jQuery calls, weak sanitisation, bad regex filters and code injection
+- Parses the SARIF results into each finding's severity and full taint path, from the user input source to the dangerous sink, with file and line numbers
+- React and Bootstrap front end, Node.js and Express back end, and MySQL to store projects and scan history
 
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/detect-dark.svg" />
