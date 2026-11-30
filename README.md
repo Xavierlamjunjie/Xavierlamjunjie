@@ -1,6 +1,6 @@
 <img src="./assets/banner.svg" width="100%" alt="Xavier Lam, Information Security undergraduate at the Singapore Institute of Technology" />
 
-I'm looking for a cybersecurity internship in security operations, threat detection or penetration testing.
+I'm looking for a cybersecurity internship in security operations or threat detection.
 
 [LinkedIn](https://linkedin.com/in/xavier-lam-jun-jie)
 
@@ -19,6 +19,8 @@ Added the Cookie Muncher challenge and a quiz admin page with bulk CSV import to
 
 **[UOB ATM cash replenishment](https://github.com/Xavierlamjunjie/AWS-UOB-hackathon-ATM)** &nbsp;<sub>UOB hackathon, 2026</sub><br />
 A React dashboard with ATM demand forecasting, a constraint-based replenishment scheduler and a crew route planner.
+
+<p><a href="https://github.com/Xavierlamjunjie/AWS-UOB-hackathon-ATM"><img src="./assets/uob-dashboard.png" width="100%" alt="UOB ATM cash replenishment planner: trips planned against the daily cap, priority mix, vendor workload by window, a network map of 350 ATMs and a per-ATM decision trace" /></a></p>
 
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/break-dark.svg" />
