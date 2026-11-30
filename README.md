@@ -17,7 +17,12 @@
 Added the Cookie Muncher challenge and a quiz admin page with bulk CSV import to OWASP's secure coding trainer. Three pull requests merged into the project's development repository, which is private, so code samples are available on request.
 
 **[UOB ATM cash replenishment](https://github.com/Xavierlamjunjie/AWS-UOB-hackathon-ATM)** &nbsp;<sub>UOB hackathon, 2026</sub><br />
-A React dashboard with ATM demand forecasting, a constraint-based replenishment scheduler and a crew route planner.
+UOB's operations team plans cash refills for about 350 ATMs across Singapore largely by hand. Refill too late and an ATM runs dry; refill too early and the bank pays for a wasted trip. My planner decides, the day before, whether each ATM needs a visit and in which vendor window: P0 overnight, P1 morning or P2 afternoon.
+
+- Forecasts each ATM's demand, adjusting for paydays and public holidays, and projects when its cash will fall below the 25% threshold
+- Enforces UOB's rules: at most 190 trips a day, one refill per ATM per day, a 65/25/10 P0/P1/P2 mix, and a forced refill on day 15
+- Explains the decision for every ATM and exports a vendor-ready CSV before the 4:30pm cutoff
+- Built in React with Recharts, running on synthetic data
 
 <p><a href="https://github.com/Xavierlamjunjie/AWS-UOB-hackathon-ATM"><img src="./assets/uob-dashboard.png" width="100%" alt="UOB ATM cash replenishment planner: trips planned against the daily cap, priority mix, vendor workload by window, a network map of 350 ATMs and a per-ATM decision trace" /></a></p>
 
