@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="64" viewBox="0 0 620 64" role="img" aria-label="Build: tools and features I shipped">
+<style>.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}</style>
+<rect x="0.5" y="0.5" width="619" height="63" rx="10" fill="#f6f8fa" stroke="#1f2328" stroke-opacity="0.1"/>
+<text x="28" y="41" class="m" font-size="26" fill="#0e7c86">$ <tspan fill="#1f2328" font-weight="600">build</tspan></text>
+<text x="169" y="40" class="m" font-size="19" fill="#59636e">tools and features I shipped</text>
+</svg>

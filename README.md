@@ -1,0 +1,52 @@
+<img src="./assets/banner.svg" width="100%" alt="Xavier Lam, Information Security undergraduate at the Singapore Institute of Technology" />
+
+I'm looking for a cybersecurity internship in security operations, threat detection or penetration testing.
+
+[LinkedIn](https://linkedin.com/in/xavier-lam-jun-jie)
+
+<p><picture>
+  <source media="(max-width: 600px)" srcset="./assets/timeline-mobile.svg" />
+  <img src="./assets/timeline.svg" width="100%" alt="Timeline: 2020 Singapore Polytechnic, Diploma in Infocomm Security; 2022 Raffles Medical Group, Cybersecurity engineer intern; 2022-23 OWASP Mimosa, Student developer, 3 PRs merged; 2023 Kyndryl, Deskside engineer, M365 migration; 2025 SIT, BEng Information Security, CCNA; 2026 CyberBlitz and UOB, CTF author, hackathon builder; now SOC-200 (OSDA), OSCP or CPTS next" />
+</picture></p>
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/build-dark.svg" />
+  <img src="./assets/build-light.svg" width="460" alt="Build: tools and features I shipped" />
+</picture></p>
+
+**[OWASP Mimosa](https://owasp.org/projects/mimosa)** &nbsp;<sub>Student developer, 2022 to 2023</sub><br />
+Added the Cookie Muncher challenge and a quiz admin page with bulk CSV import to OWASP's secure coding trainer. Three pull requests merged into the project's development repository, which is private, so code samples are available on request.
+
+**[UOB ATM cash replenishment](https://github.com/Xavierlamjunjie/AWS-UOB-hackathon-ATM)** &nbsp;<sub>UOB hackathon, 2026</sub><br />
+A React dashboard with ATM demand forecasting, a constraint-based replenishment scheduler and a crew route planner.
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/break-dark.svg" />
+  <img src="./assets/break-light.svg" width="460" alt="Break: targets and challenges I attacked" />
+</picture></p>
+
+**Parcel 404: Lost in Transit** &nbsp;<sub>CTF author, CyberBlitz 2026</sub><br />
+A Medium-Hard JWT web exploitation challenge, shipped with tiered hints and negative test cases.
+<!-- Link the repo here once it is public. -->
+
+**[XSScan](https://github.com/FYP-SP/XSScan-Windows)** &nbsp;<sub>Team lead, Singapore Polytechnic</sub><br />
+Led a team of five building a cross-site scripting scanner for web applications.
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/detect-dark.svg" />
+  <img src="./assets/detect-light.svg" width="460" alt="Detect: telemetry I collect and investigate" />
+</picture></p>
+
+**Wazuh SIEM lab:** agents on DMZ web and DNS servers reporting to a Wazuh manager<br />
+**Raffles Medical Group:** endpoint security reporting in Cortex XDR and Symantec Endpoint Protection<br />
+**Elastic SIEM:** querying logs in Kibana with KQL
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fix-dark.svg" />
+  <img src="./assets/fix-light.svg" width="460" alt="Fix: systems I hardened" />
+</picture></p>
+
+**10+ servers** hardened to CIS Benchmarks during my internship at Raffles Medical Group<br />
+**Layer 2 defences** on Cisco switches and ASA firewalls: MAC flooding, VLAN hopping, STP attacks, DHCP spoofing and ARP poisoning, each executed and then mitigated
+
+<sub>CCNA 2025 &nbsp;/&nbsp; Top 10% on TryHackMe &nbsp;/&nbsp; Python, Java, JavaScript, React, Flask, SQL, Linux, AWS</sub>
