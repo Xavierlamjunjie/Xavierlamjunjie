@@ -1,7 +1,7 @@
 <img src="./assets/banner.svg" width="100%" alt="Xavier Lam, Information Security undergraduate at the Singapore Institute of Technology" />
 
 
-[LinkedIn](https://linkedin.com/in/xavier-lam-jun-jie)
+[LinkedIn](https://www.linkedin.com/in/xavier-lam---/)
 
 <p><picture>
   <source media="(max-width: 600px)" srcset="./assets/timeline-mobile.svg" />
