@@ -26,6 +26,16 @@ UOB's operations team plans cash refills for about 350 ATMs across Singapore lar
 
 <p><a href="https://github.com/Xavierlamjunjie/AWS-UOB-hackathon-ATM"><img src="./assets/uob-dashboard.png" width="100%" alt="UOB ATM cash replenishment planner: trips planned against the daily cap, priority mix, vendor workload by window, a network map of 350 ATMs and a per-ATM decision trace" /></a></p>
 
+**[PhishFlow](https://github.com/Xavierlamjunjie/phishflow)** &nbsp;<sub>Personal project, 2026</sub><br />
+A phishing-response playbook builder that replays a documented breach, Podesta 2016, against your playbook. The attacker's steps and your response steps run on the same case clock, so a correct verdict that arrives too late still loses.
+
+- Lay out response steps as a node graph, each tagged with its NIST SP 800-61 phase and MITRE ATT&CK technique
+- Every step is scored from evidence, not a script. The 2016 workflow, one IT reply with a free-text verdict, ends in BREACH. An improved playbook with header and URL analysis, a two-person verdict and containment ends in STOPPED, even after the user has clicked
+- Optional AI triage through a locked-down local bridge to Claude Code: no API key, no tools and a schema-checked answer. The AI is advisory and a human verdict always decides
+- React, React Flow and TypeScript, with 294 unit and 28 end-to-end tests. Case facts come from public reporting, and the timings are reconstructed and labelled as a simulation
+
+<p><a href="https://github.com/Xavierlamjunjie/phishflow"><img src="./assets/phishflow.png" width="100%" alt="PhishFlow replaying the improved playbook in the assume-breach scenario: containment controls live at T+102 block the attacker's login at T+120, ending in STOPPED" /></a></p>
+
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/break-dark.svg" />
   <img src="./assets/break-light.svg" width="460" alt="Break: targets and challenges I attacked" />
